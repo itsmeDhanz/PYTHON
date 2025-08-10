@@ -1,0 +1,1 @@
+data = "Iqdhan guanteng puoool!"
